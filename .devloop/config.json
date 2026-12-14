@@ -1,0 +1,40 @@
+{
+  "verification_commands": [
+    {
+      "name": "fmt",
+      "program": "cargo",
+      "args": [
+        "fmt",
+        "--all",
+        "--",
+        "--check"
+      ]
+    },
+    {
+      "name": "clippy",
+      "program": "cargo",
+      "args": [
+        "clippy",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ]
+    },
+    {
+      "name": "test",
+      "program": "cargo",
+      "args": [
+        "test"
+      ]
+    },
+    {
+      "name": "build",
+      "program": "cargo",
+      "args": [
+        "build",
+        "--release"
+      ]
+    }
+  ]
+}

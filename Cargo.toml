@@ -1,0 +1,21 @@
+[package]
+name = "devloop"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+description = "Lightweight state, quality-gate and verification CLI for the DevLoop agent workflow"
+publish = false
+
+[dependencies]
+anyhow = "1"
+blake3 = "1"
+clap = { version = "4", features = ["derive", "env"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+
+[target.'cfg(unix)'.dependencies]
+signal-hook = "0.3"
+
+[profile.release]
+strip = true

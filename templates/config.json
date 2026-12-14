@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "activation": "manual",
+  "default_mode": "standard",
+  "max_retries": 3,
+  "verification_commands": [],
+  "memory_enabled": true,
+  "auto_apply_minor_improvements": false
+}

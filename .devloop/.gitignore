@@ -1,0 +1,3 @@
+# Local task runs and logs stay out of git; config, memory and improvements are shared.
+runs/
+lock
