@@ -336,3 +336,7 @@ tests/       cli.rs
 - Claude Code: https://code.claude.com/docs/en/skills , `/sub-agents` , `/memory`
 - Codex: https://developers.openai.com/codex/skills , `/subagents` , `/guides/agents-md`
 - Antigravity: https://antigravity.google/docs/skills , `/subagents` , `/rules-workflows` , `/customization-discovery`
+
+## 라이선스
+
+[MIT](LICENSE)
